@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: #0003;
+      }
+      .signupForm {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid none;
+      }
+      #username {
+        width: 300px;
+        margin-bottom: 40px;
+        height: 40px;
+      }
+      .signupForm input[type="submit"] {
+        background-color: darkorange;
+        color: wheat;
+        border: 1px solid transparent;
+        border-radius: 20px;
+        padding: 10px 25px;
+      }
+      .success {
+        border: 1px solid green;
+      }
+      .error {
+        border: 1px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="display: flex; justify-content: center; align-items: center">
+      <h1 id="servan">Domasdas</h1>
+    </div>
+    <form class="signupForm">
+      <input
+        type="text"
+        name="username"
+        id="username"
+        placeholder="Enter Username"
+      />
+      <div style="margin-bottom: 10px; color: red" class="message"></div>
+      <input type="submit" value="submit" />
+    </form>
+    <script src="form.js"></script>
+  </body>
+</html>
